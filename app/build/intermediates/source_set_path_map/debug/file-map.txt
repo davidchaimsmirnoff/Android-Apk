@@ -1,0 +1,7 @@
+com.example.myapp-pngs-0 /data/data/com.termux/files/home/MyApp/app/build/generated/res/pngs/debug
+com.example.myapp-resValues-1 /data/data/com.termux/files/home/MyApp/app/build/generated/res/resValues/debug
+com.example.myapp-packageDebugResources-2 /data/data/com.termux/files/home/MyApp/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.myapp-packageDebugResources-3 /data/data/com.termux/files/home/MyApp/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.myapp-merged_res-4 /data/data/com.termux/files/home/MyApp/app/build/intermediates/merged_res/debug
+com.example.myapp-debug-5 /data/data/com.termux/files/home/MyApp/app/src/debug/res
+com.example.myapp-main-6 /data/data/com.termux/files/home/MyApp/app/src/main/res
